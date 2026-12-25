@@ -1,9 +1,9 @@
 cask "token-dashboard" do
   arch arm: "aarch64", intel: "x64"
 
-  version "5.1.13"
-  sha256 arm:   "d1480dc63d69adba5c7d3ed7bdc849907588ba7b152e01fcec67e92a599c78ae",
-         intel: "d38ba86bbc9d19351b822e1e4d2dd8e90956591115f61604cdb422d79a276e43"
+  version "5.1.14"
+  sha256 arm:   "db0140f3f89791a46888093a4c6dfb37535c8721a968201d0fcb7be3d134d812",
+         intel: "38a8fb673f993fb1ce7a3c5aad0145f7d4116a9ff461a779573b432641684a2a"
 
   url "https://github.com/Arylmera/Token-Dashboard/releases/download/v#{version}/Token.Dashboard_#{version}_#{arch}.dmg"
   name "Token Dashboard"
